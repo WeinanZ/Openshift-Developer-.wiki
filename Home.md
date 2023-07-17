@@ -43,4 +43,5 @@ As part of this exam, you should be able to perform these tasks:
 * Use pre-existing templates written in either JSON or YAML format
 * Work with multi-container templates
 * Add custom parameters to a template
-During the exam you may be required to work with one or more pre-written applications. You will not be required to modify application code however in some cases you may need to utilize supplied documentation in order to fully test and complete the deployment of a given application.
+
+### During the exam you may be required to work with one or more pre-written applications. You will not be required to modify application code however in some cases you may need to utilize supplied documentation in order to fully test and complete the deployment of a given application.
